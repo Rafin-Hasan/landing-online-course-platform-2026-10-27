@@ -1,5 +1,7 @@
 # Learnly
 
+**Live demo:** https://rafin-hasan.github.io/landing-online-course-platform-2026-10-27/
+
 A single-page landing site (React + Vite + Tailwind CSS) for **Online Course Platform**.
 
 ## Run locally
